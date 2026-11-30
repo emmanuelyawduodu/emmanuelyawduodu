@@ -27,44 +27,50 @@
 
 <img src="./h-projects.svg" alt="Featured projects" width="900" />
 
-</div>
-
-| Project | What it is | Stack |
-|---|---|---|
-| **AI Data Analyst with Claude Code** | Agentic analytics system with 25 subagents and 45 markdown skills that answers business questions in plain English | Claude Code, Agents, Data Warehouse |
-| **Self-Healing Data Pipeline** | ETL pipeline that detects schema drift and uses a local LLM (Ollama, Phi-3) to remap columns with no downtime | Python, Pandas, Local LLM, MLOps |
-| **Self-Correcting Code Assistant** | Agent that writes Python, runs it, reads errors and rewrites until it works | LangChain, Ollama, Agents |
-| **LLM Cost & Latency Tracker** | Logs tokens, latency, cost and status of each LLM call in SQLite, with a Streamlit dashboard (based on an AmanXai tutorial) | Ollama, SQLite, Streamlit |
-| **DocuSight AI** | Upload documents, then extract, summarize and query them | Streamlit, Document AI, LLM |
-| **Agentic RAG and MCP Multi-Agent systems** | Retrieval with agentic reasoning, plus coordinated agents on the Model Context Protocol | Agentic RAG, MCP |
-| **Conversational Voice AI** | Real-time speech-to-text, reasoning and text-to-speech loop | Voice AI, Speech |
-
-<div align="center">
+<table>
+<tr><td><img src="./card-p1.svg" alt="AI Data Analyst with Claude Code" width="440" /></td><td><img src="./card-p2.svg" alt="Self-Healing Data Pipeline" width="440" /></td></tr>
+<tr><td><img src="./card-p3.svg" alt="Self-Correcting Code Assistant" width="440" /></td><td><img src="./card-p4.svg" alt="LLM Cost and Latency Tracker" width="440" /></td></tr>
+<tr><td><img src="./card-p5.svg" alt="DocuSight AI" width="440" /></td><td><img src="./card-p6.svg" alt="Agentic RAG and MCP Multi-Agent systems" width="440" /></td></tr>
+<tr><td><img src="./card-p7.svg" alt="Conversational Voice AI" width="440" /></td><td><img src="./card-p8.svg" alt="Self-Serve A/B Testing Platform" width="440" /></td></tr>
+</table>
 
 <img src="./h-research.svg" alt="Research and data storytelling" width="900" />
 
-</div>
+<img src="./research.svg" alt="Research: Quantum Advantage Ledger, Forty-Two Years of Inference Silicon, Attention Residuals Explained, Three Clocks One Ocean, Live Longitude Terminal" width="900" />
 
-- **The Quantum Advantage Ledger:** five big quantum-computing claims, each rated on evidence (twelve cited sources)
-- **Forty-Two Years of Inference Silicon:** interactive 1985–2026 AI-chip sector deep dive
-- **Attention Residuals Explained:** interactive explainer of a March 2026 Moonshot AI paper
-- **Three Clocks, One Ocean:** D3.js scrollytelling on freight cycles
-- **Live Longitude Terminal:** Bloomberg-style ASCII market monitor
+<img src="./h-algorithms.svg" alt="Algorithms in motion" width="900" />
 
-<div align="center">
+<img src="./algorithms.svg" alt="Animated gradient descent, k-means, bubble sort, binary search, decision tree and backpropagation" width="900" />
 
 <img src="./h-experience.svg" alt="Experience" width="900" />
 
+<img src="./experience.svg" alt="Experience timeline" width="900" />
+
 </div>
 
+<details>
+<summary><b>Plain-text version of projects and experience</b></summary>
+
+- **AI Data Analyst with Claude Code:** agentic analytics system with 25 subagents and 45 markdown skills that answers business questions in plain English (Claude Code, Agents, Data Warehouse)
+- **Self-Healing Data Pipeline:** ETL pipeline that detects schema drift and uses a local LLM (Ollama, Phi-3) to remap columns with no downtime
+- **Self-Correcting Code Assistant:** agent that writes Python, runs it, reads errors and rewrites until it works (LangChain, Ollama)
+- **LLM Cost & Latency Tracker:** logs tokens, latency, cost and status of every LLM call in SQLite, with a Streamlit dashboard (based on an AmanXai tutorial)
+- **DocuSight AI:** upload documents, then extract, summarize and query them (Streamlit, Document AI, LLM)
+- **Agentic RAG and MCP Multi-Agent systems:** retrieval with agentic reasoning, plus coordinated agents on the Model Context Protocol
+- **Conversational Voice AI:** real-time speech-to-text, reasoning and text-to-speech loop
+- **Self-Serve A/B Testing Platform:** Python framework that scaled experiments from 20 to 120 tests per quarter
 - **AI Engineer Intern, YBI Foundation (India), 2025:** cut reporting turnaround 20%, automated workflows with Python and SQL, supported real-time analytics on AWS Lambda and Kafka
-- **Machine Learning Engineer, Independent Consultant (remote), 2024–2025:** segmentation, churn and experimentation work above
+- **Machine Learning Engineer, Independent Consultant (remote), 2024–2025:** segmentation, churn models and experimentation platform
 - **Job simulations, 2025:** KPMG (cyber incident response) and Bank of America (SWOT and DCF valuation)
 - **Data Scientist Intern, YBI Foundation, 2021–2023:** forecasting and fraud analytics
+
+</details>
 
 <div align="center">
 
 <img src="./h-credentials.svg" alt="Credentials" width="900" />
+
+<img src="./credentials-network.svg" alt="Credentials network: AI and Cloud 5, Security 4, Research 1, Data and Delivery 3, Education 1" width="900" />
 
 </div>
 
@@ -99,6 +105,10 @@
 
 <div align="center">
 
-[![Explore Portfolio](https://img.shields.io/badge/View%20Portfolio-0e9f5c?style=for-the-badge)](https://emmanuelyawduodu.github.io/)
+<img src="./name-network.svg" alt="Neural network of nodes spelling EMMANUEL DUODU" width="900" />
+
+<img src="./name-classifier.svg" alt="Neural network whose output layer spells EMMANUEL DUODU" width="900" />
+
+<a href="https://emmanuelyawduodu.github.io/"><img src="./cta-view-portfolio.svg" alt="View Portfolio" width="320" /></a>
 
 </div>
