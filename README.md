@@ -68,10 +68,37 @@
 
 </div>
 
-Oracle Cloud Infrastructure 2025 Data Science Professional · Oracle Agentic AI Foundations · ISO/IEC 27001 Lead Implementer · ISO/IEC 27001:2022 Information Security Associate · EC-Council Level 3 Cyber Defender · Microsoft Student SOC Program · IBM Enterprise Design Thinking · MBA in IT (Academy Europe, Open University)
+### **AI and Cloud**
+
+- **Oracle Cloud Infrastructure 2025:** Certified Data Science Professional
+- **Oracle Agentic AI:** Certified Foundations Associate
+- **Oracle Cloud Infrastructure 2025:** Certified Foundations Associate
+- **AWS AI & ML Scholars 2025:** Challenge Completion
+- **AWS Educate:** Machine Learning Foundations
+
+### **Security**
+
+- **ISO/IEC 27001:** Lead Implementer
+- **ISO/IEC 27001:2022:** Information Security Associate
+- **EC-Council:** Level 3 Cyber Defender
+- **Microsoft:** Student SOC Program Foundations
+
+### **Research and Open Science**
+
+- **NASA:** Open Science Essentials (Nov 2026)
+
+### **Data and Delivery**
+
+- **Oracle:** MySQL Implementation Certified Associate
+- **IBM:** Enterprise Design Thinking Practitioner
+- **SkillFront:** Certified Associate in Scrum Fundamentals (CASF)
+
+### **Education**
+
+- **MBA, Information Technology:** Academy Europe (Open University), 2022–2025
 
 <div align="center">
 
-[![Visit my portfolio](https://img.shields.io/badge/Visit%20my%20portfolio-0e9f5c?style=for-the-badge)](https://emmanuelyawduodu.github.io/)
+[![Explore Portfolio](https://img.shields.io/badge/View%20Portfolio-0e9f5c?style=for-the-badge)](https://emmanuelyawduodu.github.io/)
 
 </div>
