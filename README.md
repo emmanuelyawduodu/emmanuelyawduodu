@@ -109,6 +109,6 @@
 
 <img src="./name-classifier.svg" alt="Neural network whose output layer spells EMMANUEL DUODU" width="900" />
 
-<a href="https://emmanuelyawduodu.github.io/"><img src="./cta-view-portfolio.svg" alt="View Portfolio" width="320" /></a>
+<a href="https://emmanuelyawduodu.github.io/"><img src="./cta-view-portfolio.svg" alt="Explore Portfolio" width="320" /></a>
 
 </div>
